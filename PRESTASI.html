@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Gallery</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('bglain.jpg') center/cover no-repeat fixed;
+            text-align: center;
+        }
+
+        h1 {
+            margin-top: 40px;
+            font-size: 36px;
+            color: #333;
+            font-weight: 800;
+        }
+
+        p.subtitle {
+            color: #888;
+            margin-bottom: 40px;
+        }
+
+        .portfolio-container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 0 auto 60px auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .item {
+            background: rgba(255, 255, 255, 0.78);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+            -webkit-backdrop-filter: blur(6px);
+            backdrop-filter: blur(6px);
+        }
+
+        .item img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .item-title {
+            font-size: 20px;
+            margin-top: 15px;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .item-category {
+            margin-bottom: 20px;
+            color: #777;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .portfolio-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .portfolio-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>PORTFOLIO</h1>
+    <p class="subtitle">Lorem ipsum sit amet consectetur.</p>
+
+    <div class="portfolio-container">
+
+        <!-- 1 -->
+        <div class="item">
+            <img src="MANIC.png" alt="">
+            <div class="item-title">Diterima di MAN UNGGULAN</div>
+            <div class="item-category"></div>
+        </div>
+
+        <!-- 2 -->
+        <div class="item">
+            <img src="WIN.png" alt="">
+            <div class="item-title">Lomba Story Telling Bahasa Inggris</div>
+            <div class="item-category"></div>
+        </div>
+
+        <!-- 3 -->
+        <div class="item">
+            <img src="WINN.png" alt="">
+            <div class="item-title">OMBN Mapel IPS</div>
+            <div class="item-category"></div>
+        </div>
+
+        <!-- 4 -->
+        <div class="item">
+            <img src="WINNN.png" alt="">
+            <div class="item-title">Penyerahan Trophy GSI</div>
+            <div class="item-category"></div>
+        </div>
+
+        <!-- 5 -->
+        <div class="item">
+            <img src="WINNNNN.png" alt="">
+            <div class="item-title">Peraih Medali Perak & Perunggu</div>
+            <div class="item-category"></div>
+        </div>
+
+        <!-- 6 -->
+        <div class="item">
+            <img src="WINNNNNN.png" alt="">
+            <div class="item-title">O2SN OSN</div>
+            <div class="item-category"></div>
+        </div>
+
+        <!-- 7 -->
+        <div class="item">
+            <img src="WINNNNNNN.png" alt="">
+            <div class="item-title">Gala Siswa Indonesia</div>
+            <div class="item-category"></div>
+        </div>
+
+        <!-- 8 -->
+        <div class="item">
+            <img src="WINNNNNNNN.png" alt="">
+            <div class="item-title">Popda Banten 2024</div>
+            <div class="item-category"></div>
+        </div>
+
+
+        <!-- 6
+
